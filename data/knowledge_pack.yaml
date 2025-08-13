@@ -1,0 +1,355 @@
+AQA:
+  Macbeth Extract:
+    description: >-
+      Summative criteria for AQA’s Paper 1 Shakespeare question, which asks
+      students to analyse an extract from a play (e.g. *Macbeth*) and relate it
+      to the play as a whole.  Responses are assessed across four
+      Ofqual‑mandated objectives (AO1–AO4), weighted approximately 15/15/7.5/2.5 per cent
+      in Literature Paper 1:contentReference[oaicite:7]{index=7}.  High‑scoring answers
+      adopt a critical, conceptualised stance, use judicious quotations and
+      explore language, structure and context; low‑scoring answers retell the
+      story with little analysis.
+    ao:
+      AO1:
+        description: >-
+          Read, understand and respond to texts; maintain a critical style and
+          develop an informed personal response; use textual references,
+          including quotations, to support and illustrate interpretations:contentReference[oaicite:8]{index=8}.
+        weight: 15
+      AO2:
+        description: >-
+          Analyse the language, form and structure used by the writer to create
+          meanings and effects, using relevant subject terminology where
+          appropriate:contentReference[oaicite:9]{index=9}.
+        weight: 15
+      AO3:
+        description: >-
+          Show understanding of the relationships between texts and the contexts
+          in which they were written:contentReference[oaicite:10]{index=10}.
+        weight: 7.5
+      AO4:
+        description: >-
+          Use a range of vocabulary and sentence structures for clarity,
+          purpose and effect, with accurate spelling and punctuation:contentReference[oaicite:11]{index=11}.
+        weight: 2.5
+    bands:
+      '6':
+        keyword: "Perceptive/Assured"
+        description: >-
+          Offers a critical, conceptualised response to the task; sustains an
+          independent line of thought; uses judicious, integrated textual
+          references; analyses language, form and structure with insight;
+          explores contexts thoughtfully; writes fluently with sophisticated
+          vocabulary and varied sentence structures:contentReference[oaicite:12]{index=12}.
+      '5':
+        keyword: "Coherent/Thorough"
+        description: >-
+          Presents a developed and sustained argument; selects precise
+          quotations; analyses methods and their effects; comments on context;
+          uses apt terminology; writing is mostly accurate and assured:contentReference[oaicite:13]{index=13}.
+      '4':
+        keyword: "Straightforward/Relevant"
+        description: >-
+          Gives a clear, relevant response with some analysis; selects
+          appropriate evidence; explains language and structure in general
+          terms; shows some contextual awareness; expression is generally
+          clear:contentReference[oaicite:14]{index=14}.
+      '3':
+        keyword: "Simple/Generalised"
+        description: >-
+          Makes simple points and generalised references; identifies a few
+          features or techniques without deeper analysis; limited or implicit
+          awareness of context; writing may lack fluency:contentReference[oaicite:15]{index=15}.
+      '2':
+        keyword: "Basic/Descriptive"
+        description: >-
+          Tends to narrate or describe what happens; uses few references;
+          little evidence of analysis of methods or context; basic control of
+          vocabulary and grammar:contentReference[oaicite:16]{index=16}.
+      '1':
+        keyword: "Minimal"
+        description: >-
+          Brief or unrelated responses showing little understanding of the text;
+          minimal quotation; inaccurate or disorganised writing:contentReference[oaicite:17]{index=17}.
+    techniques:
+      high_mark:
+        - "Embed short quotations and interpret them analytically."
+        - "Analyse Shakespeare’s use of imagery, language and structural choices to explain their effects."
+        - "Explore relevant context (e.g., Jacobean beliefs, kingship, Great Chain of Being) to deepen interpretations."
+      low_mark:
+        - "Retell the plot without analysis."
+        - "Use vague language or avoid quoting the text."
+    sources:
+      - "AQA specification – assessment objectives:contentReference[oaicite:18]{index=18}"
+      - "Teacher guidance on band keywords:contentReference[oaicite:19]{index=19}"
+
+  Poetry Comparison:
+    description: >-
+      This question asks candidates to compare two poems, discussing their
+      similarities and differences in ideas, themes and techniques.  Strong
+      answers integrate quotations from both poems, analyse language,
+      structure and form, and explore contextual factors.  Lower level
+      answers may treat the poems separately or simply describe content.
+    ao:
+      AO1:
+        description: >-
+          Maintain a critical, comparative response; use references from both
+          poems to support interpretations.
+      AO2:
+        description: >-
+          Analyse the poets’ use of language, form and structure to convey
+          meanings and create effects.
+      AO3:
+        description: >-
+          Show understanding of the relationship between poems and their
+          contexts, including attitudes, time period and genre.
+      AO4:
+        description: >-
+          Use a range of vocabulary and sentence structures with accurate
+          spelling and punctuation.
+    bands:
+      '6':
+        keyword: "Perceptive/Assured"
+        description: "Develops a critical comparison supported by well‑chosen quotations; analyses methods in both poems and synthesises context to form an assured argument."
+      '5':
+        keyword: "Coherent/Thorough"
+        description: "Offers a thoughtful, sustained comparison with clear textual support; explores techniques and contexts with precision."
+      '4':
+        keyword: "Straightforward/Relevant"
+        description: "Provides clear comparisons and selects appropriate references; shows some analysis of language and structure."
+      '3':
+        keyword: "Simple/Generalised"
+        description: "Makes simple comparative points; relies on general statements with limited textual evidence."
+      '2':
+        keyword: "Basic/Descriptive"
+        description: "Describes each poem separately; little or no comparison; minimal analysis."
+      '1':
+        keyword: "Minimal"
+        description: "Very brief response; may misunderstand one or both poems."
+    techniques:
+      high_mark:
+        - "Use linking phrases (e.g., ‘similarly’, ‘in contrast’) to structure comparisons."
+        - "Select short quotes from both poems and discuss language, imagery and structure in tandem."
+        - "Consider the poets’ contexts (e.g., era, background, purpose) when comparing."
+      low_mark:
+        - "Analyse only one poem in detail while ignoring the other."
+        - "List similarities without explaining how they convey meaning."
+    sources:
+      - "Assessment objectives (same as Macbeth):contentReference[oaicite:20]{index=20}"
+
+  Language Paper 1:
+    Q2:
+      description: >-
+        Question 2 of AQA’s English Language Paper 1 asks candidates to
+        analyse how a writer uses language.  Students should identify
+        language devices and sentence forms, quote from the text and
+        comment on their effects:contentReference[oaicite:21]{index=21}.
+      high_mark_techniques:
+        - "Identify specific language techniques (e.g., metaphor, simile, alliteration, sentence forms)."
+        - "Use the PETAL structure (Point, Evidence, Technique, Analysis, Link) to organise your answer:contentReference[oaicite:22]{index=22}."
+        - "Explain the effect of the writer’s language choices on the reader."
+      low_mark_techniques:
+        - "Simply quote without explaining the effect."
+        - "Identify techniques but fail to link them back to the question."
+      sources:
+        - "Exam timing guide for Paper 1:contentReference[oaicite:23]{index=23}"
+
+    Q3:
+      description: >-
+        Question 3 asks for an analysis of how the writer uses structure in
+        the whole text.  Candidates should trace the organisation of the
+        passage (beginning, middle, end), identify structural devices and
+        explain how they influence meaning:contentReference[oaicite:24]{index=24}.
+      high_mark_techniques:
+        - "Comment on shifts in focus, perspective or time across the passage."
+        - "Discuss paragraphing, sentence length and sequencing, and explain their effect on the reader."
+        - "Use comparative phrases to show how the text develops from beginning to end."
+      low_mark_techniques:
+        - "Describe events without relating them to structure."
+        - "Ignore the middle or end of the extract when analysing structure."
+      sources:
+        - "Exam timing guide for Paper 1:contentReference[oaicite:25]{index=25}"
+
+    Q4:
+      description: >-
+        Question 4 requires students to evaluate a statement about the text,
+        expressing how far they agree and supporting their view with evidence
+        and analysis:contentReference[oaicite:26]{index=26}.
+      high_mark_techniques:
+        - "Adopt a clear position (agree or partially agree) and support it with three well‑structured PETAL paragraphs."
+        - "Quote and analyse language and structural features to justify your evaluation."
+        - "Conclude with a personal response that directly addresses the statement:contentReference[oaicite:27]{index=27}."
+      low_mark_techniques:
+        - "Repeat the statement without adding analysis."
+        - "Use unsupported opinions instead of textual evidence."
+      sources:
+        - "Exam timing guide for Paper 1:contentReference[oaicite:28]{index=28}"
+
+  Descriptive Writing:
+    description: >-
+      The descriptive/narrative writing task (Paper 1 Question 5) is marked on
+      two strands: AO5 (content and organisation) and AO6 (technical
+      accuracy).  Higher level responses are engaging and convincing with a
+      well‑structured tone and sophisticated vocabulary:contentReference[oaicite:29]{index=29}.
+    ao:
+      AO5:
+        description: >-
+          Content and organisation – judged on how effectively the piece
+          communicates and organises ideas.  Level 4 responses are engaging
+          and convincing; Level 3 responses are clear and consistent; Level 2
+          responses show understanding but may lack development; Level 1
+          responses link to the task but ideas are limited:contentReference[oaicite:30]{index=30}.
+      AO6:
+        description: >-
+          Technical accuracy – assessed through sentence structure, vocabulary
+          and grammar.  Level 4 demonstrates consistently accurate, varied
+          sentences and sophisticated vocabulary; Level 3 constructs a tone
+          with mostly accurate spelling and grammar; Level 2 shows some
+          variation but with occasional errors; Level 1 evidences basic
+          punctuation and spelling of simple words:contentReference[oaicite:31]{index=31}.
+    high_mark_techniques:
+      - "Plan your response carefully: decide on structure, setting, perspective and tone before writing:contentReference[oaicite:32]{index=32}."
+      - "Use a range of sentence structures and punctuation for effect:contentReference[oaicite:33]{index=33}."
+      - "Employ vivid sensory detail and imagery to create a picture in the reader’s mind:contentReference[oaicite:34]{index=34}."
+    low_mark_techniques:
+      - "Write without a plan, resulting in unclear structure."
+      - "Overcomplicate the plot instead of focusing on description."
+      - "Ignore technical accuracy – frequent spelling and grammar errors."
+    sources:
+      - "Student‑friendly mark scheme:contentReference[oaicite:35]{index=35}"
+      - "Exam planning and technique tips:contentReference[oaicite:36]{index=36}:contentReference[oaicite:37]{index=37}"
+
+Edexcel:
+  Macbeth Extract:
+    description: >-
+      Edexcel’s Shakespeare question also assesses AO1–AO4.  The weighting
+      is broadly similar to AQA, and the descriptors emphasise a critical,
+      exploratory response at the top level, moving down to descriptive or
+      irrelevant responses at the bottom.  Because the official mark
+      schemes are not reproduced here, the following bands are paraphrased.
+    ao:
+      AO1:
+        description: "Develop a personal and critical response supported by evidence."
+      AO2:
+        description: "Analyse how language, form and structure create meanings and effects."
+      AO3:
+        description: "Explain the relationship between the play and its context (e.g., cultural, historical)."
+      AO4:
+        description: "Use a wide vocabulary and accurate grammar and punctuation."
+    bands:
+      '6':
+        keyword: "Critical/Exploratory"
+        description: "Sustains a sophisticated argument with perceptive analysis and judicious textual evidence; explores context and authorial methods."
+      '5':
+        keyword: "Thoughtful/Analytical"
+        description: "Develops a considered interpretation with well‑selected references; analyses methods and begins to consider context."
+      '4':
+        keyword: "Clear/Consistent"
+        description: "Explains ideas clearly, using relevant references; shows some analysis of language and structure."
+      '3':
+        keyword: "Descriptive/Generalised"
+        description: "Describes content and makes general comments; limited analysis or context."
+      '2':
+        keyword: "Simple/Limited"
+        description: "Basic understanding with few references; little evidence of analysis."
+      '1':
+        keyword: "Minimal"
+        description: "Brief, inaccurate or unrelated response."
+    techniques:
+      high_mark:
+        - "Explore key quotations from the extract and whole play."
+        - "Discuss character development and themes using precise language."
+        - "Reference relevant context, such as Elizabethan audiences and beliefs."
+      low_mark:
+        - "Retell events without analysis or context."
+        - "Make unsupported assertions."
+    sources:
+      - "Assessment objectives (shared across boards):contentReference[oaicite:38]{index=38}"
+
+OCR:
+  Macbeth Extract:
+    description: >-
+      OCR’s J352 specification assesses the same four objectives.  High‑level
+      responses are perceptive and detailed; low‑level answers are
+      descriptive or irrelevant.  The band descriptors mirror the
+      perceptive/coherent/straightforward/simple/minimal hierarchy used by
+      other boards.
+    ao:
+      AO1:
+        description: "Develop an informed personal response supported by textual evidence."
+      AO2:
+        description: "Analyse language, form and structure with appropriate terminology."
+      AO3:
+        description: "Show understanding of context and relationships between texts."
+      AO4:
+        description: "Write accurately and fluently using a range of vocabulary and grammar."
+    bands:
+      '6':
+        keyword: "Perceptive/Assured"
+        description: "Provides a critical, analytical response with integrated evidence and insightful contextual awareness."
+      '5':
+        keyword: "Coherent/Thorough"
+        description: "Delivers a sustained argument with detailed references and clear analysis."
+      '4':
+        keyword: "Straightforward/Relevent"
+        description: "Offers a clear explanation with some analysis and appropriate evidence."
+      '3':
+        keyword: "Simple/Generalised"
+        description: "Makes simple points; limited analysis and context."
+      '2':
+        keyword: "Basic/Descriptive"
+        description: "Describes content with minimal evidence or analysis."
+      '1':
+        keyword: "Minimal"
+        description: "Very brief or irrelevant response."
+    techniques:
+      high_mark:
+        - "Link analysis of language to the play’s larger themes."
+        - "Comment on stagecraft and dramatic irony."
+      low_mark:
+        - "Offer narrative summary without interpretation."
+    sources:
+      - "Assessment objectives:contentReference[oaicite:39]{index=39}"
+
+WJEC Eduqas:
+  Macbeth Extract:
+    description: >-
+      Eduqas also uses AO1–AO4 for its Shakespeare questions.  Candidates are
+      rewarded for perceptive analysis, thoughtful selection of evidence and
+      contextual understanding; weaker responses may simply retell the plot.
+    ao:
+      AO1:
+        description: "Maintain a personal response with relevant references to the text."
+      AO2:
+        description: "Explain how writers use language, structure and form to shape meanings."
+      AO3:
+        description: "Demonstrate understanding of context and relationships."
+      AO4:
+        description: "Use accurate spelling, punctuation and grammar."
+    bands:
+      '6':
+        keyword: "Perceptive/Assured"
+        description: "Critical, insightful analysis with sophisticated expression."
+      '5':
+        keyword: "Coherent/Thorough"
+        description: "Sustained response with detailed evidence and analysis."
+      '4':
+        keyword: "Straightforward/Relevent"
+        description: "Clear argument with some analysis."
+      '3':
+        keyword: "Simple/Generalised"
+        description: "General points with limited evidence."
+      '2':
+        keyword: "Basic/Descriptive"
+        description: "Narrates or describes with little analysis."
+      '1':
+        keyword: "Minimal"
+        description: "Little or no response or misunderstanding of the task."
+    techniques:
+      high_mark:
+        - "Integrate brief quotations into analysis."
+        - "Discuss language and dramatic techniques with context."
+      low_mark:
+        - "Simply summarise the extract."
+    sources:
+      - "Assessment objectives:contentReference[oaicite:40]{index=40}"
